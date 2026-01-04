@@ -1,6 +1,6 @@
 # DEX Trading Metrics Warehouse (SQL-Only)
 
-A portfolio-grade **analytics engineering** repo: star schema, governed KPIs, cohort + funnel analyses, and SQL tests. Runs on **DuckDB** (recommended) or **Postgres**.
+An analytics engineering repo: star schema, governed KPIs, cohort + funnel analyses, and SQL tests. Runs on **DuckDB** (recommended) or **Postgres**.
 
 ## Quickstart (DuckDB)
 ```bash
